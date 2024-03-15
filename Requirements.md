@@ -1,0 +1,35 @@
+- [x] App should be responsive across different devices and screen sizes.
+- [ ] All inputs should be validated and sanitized on both the _**front-end**_ and the _**back-end**_.
+    - [ ] username:
+        - [ ] No special characters allowed except underscore.
+        - [ ] A set limit on the number of characters.
+    - [ ] password:
+        - [ ] Only a limited number of special characters allowed.
+        - [ ] A set limit in the number of characters.
+    - [ ] board posts
+        - [ ] Only a limited number of characters allowed.
+    - [ ] comments
+        - [ ] Only a limited number of characters allowed.
+- [x] Anyone should be able to read all the posts and comments.
+    - [x] All posts and comments should be public.
+- [ ] Anyone should be able to log in with a demo member/admin account.
+- [x] Anyone should be able to sign up with username and password.
+- [ ] A member should be able to log in with username and password.
+- [x] A member should be able to create new posts.
+- [x] A member should be able to create new comments.
+- [x] A member should be able to edit their own posts.
+- [x] A member should be able to delete their own posts.
+- [x] A member should be able to edit their own comments.
+- [x] A member should be able to delete their own comments.
+- [ ] An admin should be able to delete any posts. _**(need to verify from front-end)**_
+- [ ] An admin should be able to delete any comments. _**(need to verify from front-end)**_
+- [x] A discussion board should have zero or more posts associated with it.
+    - [x] There should be one-to-many relationship between a discussion board and its posts.
+- [x] A post should have the following properties.
+    - [x] Author, subject, text, created date, updated date.
+- [x] A post should have zero or more comments associated with it.
+    - [x] There should be one-to-many relationship between a post and its comments.
+- [x] A comment should have the following properties.
+    - [x] Author, text, created date, updated date.
+- [x] A user should have one-to-many relationship with posts and comments.
+- [x] *(removed)* A user's profile should show their username and a profile photo.
