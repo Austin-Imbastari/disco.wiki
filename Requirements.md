@@ -13,7 +13,8 @@
         - [ ] Only a limited number of characters allowed.
 - [x] Anyone should be able to read all the posts and comments.
     - [x] All posts and comments should be public.
-- [ ] Anyone should be able to log in with a demo member/admin account.
+- [ ] Anyone should be able to log in with a demo member account.
+- [ ] Anyone should be able to log in with a demo admin account.
 - [x] Anyone should be able to sign up with username and password.
 - [ ] A member should be able to log in with username and password.
 - [x] A member should be able to create new posts.
