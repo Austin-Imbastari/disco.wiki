@@ -1,5 +1,6 @@
 - [x] App should be responsive across different devices and screen sizes.
-- [ ] All inputs should be validated and sanitized on both the _**front-end**_ and the _**back-end**_.
+- [ ] All inputs should be _**sanitized**_ on both the _**front-end**_ and the _**back-end**_.
+- [ ] All inputs should be _**validated **_on both the _**front-end**_ and the _**back-end**_.
     - [ ] username:
         - [ ] No special characters allowed except underscore.
         - [ ] A set limit on the number of characters.
