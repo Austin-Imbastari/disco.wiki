@@ -15,8 +15,8 @@
     - [x] All posts and comments should be public.
 - [ ] Anyone should be able to log in with a _**demo member**_ account.
 - [ ] Anyone should be able to log in with a _**demo admin**_ account.
-- [x] Anyone should be able to sign up with username and password.
-- [ ] A member should be able to log in with username and password.
+- [x] Anyone should be able to _**sign up**_ with username and password.
+- [ ] A member should be able to _**log in**_ with username and password.
 - [x] A member should be able to create new posts.
 - [x] A member should be able to create new comments.
 - [x] A member should be able to edit their own posts.
