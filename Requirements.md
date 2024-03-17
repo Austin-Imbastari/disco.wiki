@@ -2,14 +2,14 @@
 - [ ] All inputs should be _**sanitized**_ on both the _**front-end**_ and the _**back-end**_.
 - [ ] All inputs should be _**validated**_ on both the _**front-end**_ and the _**back-end**_.
     - [ ] username:
-        - [ ] No special characters allowed except underscore.
-        - [ ] A set limit on the number of characters.
+        - [ ] Length must be less than or equal to 12.
+        - [ ] Length must be greater than or equal to 6.
+        - [ ] Must follow the regex rule `/^[a-zA-Z0-9_]+$/`.
     - [ ] password:
-        - [ ] Only a limited number of special characters allowed.
-        - [ ] A set limit in the number of characters.
-    - [ ] posts
-        - [ ] Title length must be less than or equal to 100.
-        - [ ] Title length must be greater than or equal to 5.
+        - [ ] Length must be greater than or equal to 6.
+    - [ ] posts (for new post and editing post)
+        - [ ] Length must be less than or equal to 100.
+        - [ ] Length must be greater than or equal to 5.
     - [ ] comments
         - [ ] No more than 350 characters allowed.
 - [x] Anyone should be able to read all the posts and comments.
