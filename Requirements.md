@@ -20,8 +20,8 @@
 - [ ] A member should be able to _**log in**_ with username and password.
 - [x] A member should be able to create new posts.
 - [x] A member should be able to create new comments.
-- [ ] A member should be able to edit their own posts.
-- [ ] A member should be able to delete their own posts.
+- [x] A member should be able to edit their own posts.
+- [x] A member should be able to delete their own posts.
 - [x] A member should be able to edit their own comments.
 - [x] A member should be able to delete their own comments.
 - [ ] An admin should be able to delete any posts. _**(need to verify from front-end)**_
