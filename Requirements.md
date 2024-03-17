@@ -10,7 +10,7 @@
     - [ ] board posts
         - [ ] Only a limited number of characters allowed.
     - [ ] comments
-        - [ ] Only a limited number of characters allowed.
+        - [ ] No more than 350 characters allowed.
 - [x] Anyone should be able to read all the posts and comments.
     - [x] All posts and comments should be public.
 - [ ] Anyone should be able to log in with a _**demo member**_ account.
