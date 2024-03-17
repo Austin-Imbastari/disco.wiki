@@ -7,8 +7,9 @@
     - [ ] password:
         - [ ] Only a limited number of special characters allowed.
         - [ ] A set limit in the number of characters.
-    - [ ] board posts
-        - [ ] Only a limited number of characters allowed.
+    - [ ] posts
+        - [ ] Title length must be less than or equal to 100.
+        - [ ] Title length must be greater than or equal to 5.
     - [ ] comments
         - [ ] No more than 350 characters allowed.
 - [x] Anyone should be able to read all the posts and comments.
