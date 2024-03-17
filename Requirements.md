@@ -1,12 +1,12 @@
 - [x] App should be responsive across different devices and screen sizes.
 - [ ] All inputs should be _**sanitized**_ on both the _**front-end**_ and the _**back-end**_.
 - [ ] All inputs should be _**validated**_ on both the _**front-end**_ and the _**back-end**_.
-    - [ ] username:
-        - [ ] Length must be less than or equal to 12.
-        - [ ] Length must be greater than or equal to 6.
-        - [ ] Must follow the regex rule `/^[a-zA-Z0-9_]+$/`.
-    - [ ] password:
-        - [ ] Length must be greater than or equal to 6.
+    - [x] username:
+        - [x] Length must be less than or equal to 12.
+        - [x] Length must be greater than or equal to 6.
+        - [x] Must follow the regex rule `/^[a-zA-Z0-9_]+$/`.
+    - [x] password:
+        - [x] Length must be greater than or equal to 6.
     - [ ] posts (for new post and editing post)
         - [ ] Length must be less than or equal to 100.
         - [ ] Length must be greater than or equal to 5.
