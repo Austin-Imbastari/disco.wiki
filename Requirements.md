@@ -11,7 +11,8 @@
         - [ ] Length must be less than or equal to 100.
         - [ ] Length must be greater than or equal to 5.
     - [ ] comments
-        - [ ] No more than 350 characters allowed.
+        - [ ] Length must be less than or equal to 350.
+        - [ ] Length must be greater than 0.
 - [x] Anyone should be able to read all the posts and comments.
     - [x] All posts and comments should be public.
 - [ ] Anyone should be able to log in with a _**demo member**_ account.
