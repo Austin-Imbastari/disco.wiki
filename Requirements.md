@@ -1,39 +1,39 @@
 - [x] App should be responsive across different devices and screen sizes.
-- [ ] HTML inputs should be _**sanitized**_ on both the _**front-end**_ and the _**back-end**_.
+- 👉 HTML inputs should be _**sanitized**_ on both the _**front-end**_ and the _**back-end**_.
 - [x] All inputs should be _**validated**_ on both the _**front-end**_ and the _**back-end**_.
-    - [x] username:
+    - **username:**
         - [x] Length must be less than or equal to 12.
         - [x] Length must be greater than or equal to 6.
         - [x] Must follow the regex rule `/^[a-zA-Z0-9_]+$/`.
-    - [x] password:
+    - **password:**
         - [x] Length must be greater than or equal to 6.
-    - [x] posts (for new post and editing post)
+    - **posts** _(for new post and editing post)_:
         - [x] Length must be less than or equal to 100.
         - [x] Length must be greater than or equal to 5.
-    - [x] comments
+    - **comments:**
         - [x] Length must be less than or equal to 350.
         - [x] Length must be greater than 0.
-- [x] Anyone should be able to read all the posts and comments.
-    - [x] All posts and comments should be public.
-- [ ] Anyone should be able to log in with a _**demo member**_ account.
-- [ ] Anyone should be able to log in with a _**demo admin**_ account.
-- [x] Anyone should be able to _**sign up**_ with username and password.
-- [ ] A member should be able to _**log in**_ with username and password.
-- [x] A member should be able to create new posts.
-- [x] A member should be able to create new comments.
-- [x] A member should be able to edit their own posts.
-- [x] A member should be able to delete their own posts.
-- [x] A member should be able to edit their own comments.
-- [x] A member should be able to delete their own comments.
-- [ ] An admin should be able to delete any posts. _**(need to verify from front-end)**_
-- [ ] An admin should be able to delete any comments. _**(need to verify from front-end)**_
-- [x] A discussion board should have zero or more posts associated with it.
-    - [x] There should be one-to-many relationship between a discussion board and its posts.
-- [x] A post should have the following properties.
-    - [x] Author, subject, text, created date, updated date.
-- [x] A post should have zero or more comments associated with it.
-    - [x] There should be one-to-many relationship between a post and its comments.
-- [x] A comment should have the following properties.
-    - [x] Author, text, created date, updated date.
+- Anyone should be able to:
+    - [x] Read all the posts and comments
+    - [x] Sign up with username and password.
+    - 👉 Automatically log in with a _**demo member**_ account.
+    - 👉 Automatically log in with a _**demo admin**_ account.
+- A member should be able to:
+    - 👉 Log in with username and password.
+    - [x] Create new posts.
+    - [x] Edit their own posts.
+    - [x] Delete their own posts.
+    - [x] Create new comments.
+    - [x] Edit their own comments.
+    - [x] Delete their own comments.
+- An admin should be able to:
+    - 👉 Edit any posts. _**(need to verify from front-end)**_
+    - 👉 Delete any posts. _**(need to verify from front-end)**_
+    - 👉 Edit any comments. _**(need to verify from front-end)**_
+    - 👉 Delete any comments. _**(need to verify from front-end)**_
+- [x] A discussion board should have zero or more posts associated with it: there should be one-to-many relationship between a discussion board and its posts.
+- [x] A post should have the following properties: author, subject, text, created date, updated date.
+- [x] A post should have zero or more comments associated with it: there should be one-to-many relationship between a post and its comments.
+- [x] A comment should have the following properties: author, text, created date, updated date.
 - [x] A user should have one-to-many relationship with posts and comments.
 - [x] *(removed)* A user's profile should show their username and a profile photo.
