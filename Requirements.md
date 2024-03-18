@@ -1,5 +1,5 @@
 - [x] App should be responsive across different devices and screen sizes.
-- [ ] All inputs should be _**sanitized**_ on both the _**front-end**_ and the _**back-end**_.
+- [ ] HTML inputs should be _**sanitized**_ on both the _**front-end**_ and the _**back-end**_.
 - [x] All inputs should be _**validated**_ on both the _**front-end**_ and the _**back-end**_.
     - [x] username:
         - [x] Length must be less than or equal to 12.
