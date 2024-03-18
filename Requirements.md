@@ -27,9 +27,7 @@
     - [x] Edit their own comments.
     - [x] Delete their own comments.
 - An admin should be able to:
-    - 👉 Edit any posts. _**(need to verify from front-end)**_
     - 👉 Delete any posts. _**(need to verify from front-end)**_
-    - 👉 Edit any comments. _**(need to verify from front-end)**_
     - 👉 Delete any comments. _**(need to verify from front-end)**_
 - [x] A discussion board should have zero or more posts associated with it: there should be one-to-many relationship between a discussion board and its posts.
 - [x] A post should have the following properties: author, subject, text, created date, updated date.
