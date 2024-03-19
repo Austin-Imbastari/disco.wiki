@@ -1,5 +1,5 @@
 - [x] App should be responsive across different devices and screen sizes.
-- 👉 HTML inputs should be _**sanitized**_ on both the _**front-end**_ and the _**back-end**_.
+- [x] HTML inputs should be _**sanitized**_ on both the _**front-end**_ and the _**back-end**_.
 - [x] All inputs should be _**validated**_ on both the _**front-end**_ and the _**back-end**_.
     - **username:**
         - [x] Length must be less than or equal to 12.
@@ -16,10 +16,10 @@
 - Anyone should be able to:
     - [x] Read all the posts and comments
     - [x] Sign up with username and password.
-    - 👉 Automatically log in with a _**demo member**_ account.
-    - 👉 Automatically log in with a _**demo admin**_ account.
+    - [x] Automatically log in with a _**demo member**_ account.
+    - [x] Automatically log in with a _**demo admin**_ account.
 - A member should be able to:
-    - 👉 Log in with username and password.
+    - [x] Log in with username and password.
     - [x] Create new posts.
     - [x] Edit their own posts.
     - [x] Delete their own posts.
@@ -27,8 +27,8 @@
     - [x] Edit their own comments.
     - [x] Delete their own comments.
 - An admin should be able to:
-    - 👉 Delete any posts. _**(need to verify from front-end)**_
-    - 👉 Delete any comments. _**(need to verify from front-end)**_
+    - [x] Delete any posts. _**(need to verify from front-end)**_
+    - [x] Delete any comments. _**(need to verify from front-end)**_
 - [x] A discussion board should have zero or more posts associated with it: there should be one-to-many relationship between a discussion board and its posts.
 - [x] A post should have the following properties: author, subject, text, created date, updated date.
 - [x] A post should have zero or more comments associated with it: there should be one-to-many relationship between a post and its comments.
